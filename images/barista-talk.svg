@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Barista gooseneck kettle pouring coffee">
+  <rect width="800" height="600" fill="#EBE2E3"/>
+  <rect x="0" y="0" width="320" height="600" fill="#5B333A" opacity="0.16"/>
+  <rect y="440" width="800" height="160" fill="#D6C3A8" opacity="0.65"/>
+  <!-- Kettle body -->
+  <path d="M445 180 L615 180 L638 345 L425 345 Z" fill="#5B333A" stroke="#2B2623" stroke-width="2" stroke-opacity="0.65"/>
+  <rect x="462" y="160" width="136" height="22" rx="4" fill="#46252B"/>
+  <circle cx="530" cy="146" r="10" fill="#2B2623" opacity="0.8"/>
+  <!-- Handle -->
+  <path d="M622 205 Q692 215 688 282 Q684 328 634 328" fill="none" stroke="#2B2623" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+  <!-- Gooseneck spout -->
+  <path d="M432 308 Q365 305 348 242 Q338 205 296 205" fill="none" stroke="#5B333A" stroke-width="16" stroke-linecap="round"/>
+  <!-- Water stream -->
+  <path d="M292 212 Q284 300 286 388" fill="none" stroke="#FAF7F2" stroke-width="4" stroke-dasharray="10 6" opacity="0.85"/>
+  <!-- Dripper & cup below -->
+  <path d="M222 365 L350 365 L312 435 L260 435 Z" fill="#F4EFE6" stroke="#2B2623" stroke-width="2" stroke-opacity="0.65"/>
+  <rect x="242" y="435" width="88" height="44" rx="4" fill="#FAF7F2" stroke="#2B2623" stroke-width="2" stroke-opacity="0.65"/>
+  <!-- Decorative quote mark -->
+  <text x="86" y="150" font-family="Georgia, serif" font-size="140" fill="#5B333A" opacity="0.22">“</text>
+  <text x="52" y="548" font-family="Georgia, serif" font-size="16" letter-spacing="4" fill="#2B2623" opacity="0.6">BARISTA TALKS · CONVERSATIONS</text>
+</svg>
