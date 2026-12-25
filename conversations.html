@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barista Talks — Coffee Is Not Optional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Coffee Is Not Optional</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="recipes.html">Recipes</a>
+        <a href="conversations.html">Barista Talks</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="prints.html">Prints</a>
+        <a href="notes.html">Notes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner page-banner--plum">
+      <div class="container page-banner-inner">
+        <span class="eyebrow eyebrow--plum">Voices Behind the Bar</span>
+        <h1 class="page-title">Conversations with Baristas</h1>
+        <p class="page-lead">Unhurried Q&amp;As with roasters, sensory judges, and café founders shaping quiet coffee culture.</p>
+        <p class="page-script">stories poured warm</p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="grid-3" id="interviews-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Coffee Is Not Optional</div>
+          <p class="footer-desc">A calm digital journal devoted to better mornings, honest beans, and the people behind the bar.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email for the Morning Dispatch" required aria-label="Email address" />
+            <button type="submit" class="btn">Join</button>
+          </form>
+          <p class="newsletter-msg" aria-live="polite"></p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="conversations.html">Barista Talks</a></li>
+            <li><a href="reviews.html">Bean &amp; Café Reviews</a></li>
+            <li><a href="prints.html">Print Gallery</a></li>
+            <li><a href="notes.html">News &amp; Coffee Facts</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Nominate a Barista</h3>
+          <p style="font-style:italic; color:var(--muted);">Know a thoughtful roaster or neighborhood café worth talking to? More conversations drop monthly.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Coffee Is Not Optional</span>
+        <span class="font-script" style="font-size:1.6rem; color:var(--plum);">quiet craft</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
