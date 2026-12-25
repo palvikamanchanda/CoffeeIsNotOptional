@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipes — Coffee Is Not Optional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Coffee Is Not Optional</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="recipes.html">Recipes</a>
+        <a href="conversations.html">Barista Talks</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="prints.html">Prints</a>
+        <a href="notes.html">Notes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner page-banner--sage">
+      <div class="container page-banner-inner">
+        <span class="eyebrow eyebrow--sage">The Brew Archive</span>
+        <h1 class="page-title">Recipes</h1>
+        <p class="page-lead">Dialed-in ratios, gentle pour rhythms, and seasonal signature cups you can make at home.</p>
+        <p class="page-script">measure gently, taste often</p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="filter-bar" id="recipe-filters" role="group" aria-label="Filter recipes">
+          <button class="filter-btn active" data-filter="All">All</button>
+          <button class="filter-btn" data-filter="Pour Over">Pour Over</button>
+          <button class="filter-btn" data-filter="Espresso">Espresso</button>
+          <button class="filter-btn" data-filter="Cold Brew">Cold Brew</button>
+          <button class="filter-btn" data-filter="Signature">Signature</button>
+        </div>
+
+        <div class="grid-3" id="recipes-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Coffee Is Not Optional</div>
+          <p class="footer-desc">A calm digital journal devoted to better mornings, honest beans, and the people behind the bar.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email for the Morning Dispatch" required aria-label="Email address" />
+            <button type="submit" class="btn">Join</button>
+          </form>
+          <p class="newsletter-msg" aria-live="polite"></p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="conversations.html">Barista Talks</a></li>
+            <li><a href="reviews.html">Bean &amp; Café Reviews</a></li>
+            <li><a href="prints.html">Print Gallery</a></li>
+            <li><a href="notes.html">News &amp; Coffee Facts</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Brew Tip</h3>
+          <p style="font-style:italic; color:var(--muted);">Weigh both your beans and your water—consistency turns good mornings into great ones.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Coffee Is Not Optional</span>
+        <span class="font-script" style="font-size:1.6rem; color:var(--sage);">pour slowly</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
