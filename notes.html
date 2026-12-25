@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News &amp; Coffee Facts — Coffee Is Not Optional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Coffee Is Not Optional</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="recipes.html">Recipes</a>
+        <a href="conversations.html">Barista Talks</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="prints.html">Prints</a>
+        <a href="notes.html">Notes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner page-banner--sage">
+      <div class="container page-banner-inner">
+        <span class="eyebrow eyebrow--sage">Field Dispatches</span>
+        <h1 class="page-title">News &amp; Coffee Facts</h1>
+        <p class="page-lead">Short updates from the specialty coffee world paired with small facts worth sharing over a second cup.</p>
+        <p class="page-script">curious by nature</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container fact-band">
+        <div>
+          <span class="eyebrow eyebrow--sage">Latest Dispatches</span>
+          <h2 class="section-title" style="margin-bottom:24px;">Coffee News</h2>
+          <div class="news-list" id="news-list"></div>
+        </div>
+        <div>
+          <span class="eyebrow eyebrow--sage">Did You Know?</span>
+          <h2 class="section-title" style="margin-bottom:24px;">Quick Facts</h2>
+          <div style="display:grid; gap:16px;" id="facts-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Coffee Is Not Optional</div>
+          <p class="footer-desc">A calm digital journal devoted to better mornings, honest beans, and the people behind the bar.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email for the Morning Dispatch" required aria-label="Email address" />
+            <button type="submit" class="btn">Join</button>
+          </form>
+          <p class="newsletter-msg" aria-live="polite"></p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="conversations.html">Barista Talks</a></li>
+            <li><a href="reviews.html">Bean &amp; Café Reviews</a></li>
+            <li><a href="prints.html">Print Gallery</a></li>
+            <li><a href="notes.html">News &amp; Coffee Facts</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Editorial Note</h3>
+          <p style="font-style:italic; color:var(--muted);">Updated with seasonal harvests, café culture shifts, and quiet curiosities.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Coffee Is Not Optional</span>
+        <span class="font-script" style="font-size:1.6rem; color:var(--sage);">worth knowing</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
